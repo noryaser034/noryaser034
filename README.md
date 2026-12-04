@@ -108,10 +108,10 @@ Hi, I'm **Nourhan Yaser Fathy** 👋 — a **UI/UX Designer** who also **builds 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=noryaser034&show_icons=true&hide_border=true&bg_color=1a1033&title_color=ff8fd1&icon_color=b68cff&text_color=e9dcff&ring_color=ff8fd1" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=noryaser034&layout=compact&hide_border=true&bg_color=1a1033&title_color=ff8fd1&text_color=e9dcff" />
+<img height="165" src="https://streak-stats.demolab.com?user=noryaser034&hide_border=true&background=1a1033&ring=ff8fd1&fire=ff8fd1&currStreakNum=e9dcff&sideNums=e9dcff&currStreakLabel=ff8fd1&sideLabels=b68cff&dates=b68cff" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=noryaser034&bg_color=1a1033&color=e9dcff&line=ff8fd1&point=7fe7ff&area=true&area_color=b68cff&hide_border=true" />
+
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=noryaser034&theme=dracula" />
 
 </div>
 
@@ -119,7 +119,7 @@ Hi, I'm **Nourhan Yaser Fathy** 👋 — a **UI/UX Designer** who also **builds 
 
 <div align="center">
 
-### ✨ Let's build something lovely together
+### ✨ Got an idea? Let's turn it into an app 🚀
 
 <a href="mailto:nor.yaser034@gmail.com"><img src="https://img.shields.io/badge/nor.yaser034@gmail.com-1a1033?style=for-the-badge&logo=gmail&logoColor=ff8fd1"/></a>
 
