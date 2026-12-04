@@ -6,6 +6,7 @@
 
 <br/>
 
+<a href="https://noryaser034.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit_my_website-ffd36b?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a1033"/></a>
 <a href="https://www.linkedin.com/in/nourhan-yaser-72b510227"><img src="https://img.shields.io/badge/LinkedIn-Connect-b68cff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1033"/></a>
 <a href="https://www.behance.net/noryaser"><img src="https://img.shields.io/badge/Behance-Portfolio-ff8fd1?style=for-the-badge&logo=behance&logoColor=white&labelColor=1a1033"/></a>
 <a href="mailto:nor.yaser034@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-7fe7ff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1033"/></a>
@@ -122,6 +123,15 @@ Hi, I'm **Nourhan Yaser Fathy** 👋 — a **UI/UX Designer** who also **builds 
 ### ✨ Got an idea? Let's turn it into an app 🚀
 
 <a href="mailto:nor.yaser034@gmail.com"><img src="https://img.shields.io/badge/nor.yaser034@gmail.com-1a1033?style=for-the-badge&logo=gmail&logoColor=ff8fd1"/></a>
+<br/>
+<a href="https://noryaser034.github.io"><img src="https://img.shields.io/badge/Website-noryaser034.github.io-ffd36b?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a1033"/></a>
+<a href="https://www.linkedin.com/in/nourhan-yaser-72b510227"><img src="https://img.shields.io/badge/LinkedIn-Connect-b68cff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1033"/></a>
+<a href="https://www.behance.net/noryaser"><img src="https://img.shields.io/badge/Behance-Portfolio-ff8fd1?style=for-the-badge&logo=behance&logoColor=white&labelColor=1a1033"/></a>
+<a href="https://www.facebook.com/profile.php?id=61580986562465"><img src="https://img.shields.io/badge/Facebook-Follow-7fe7ff?style=for-the-badge&logo=facebook&logoColor=white&labelColor=1a1033"/></a>
+<br/>
+<a href="https://www.upwork.com/freelancers/~0156d092f8abe2b52b"><img src="https://img.shields.io/badge/Upwork-Hire_me-b68cff?style=for-the-badge&logo=upwork&logoColor=white&labelColor=1a1033"/></a>
+<a href="https://wellfound.com/u/nourhan-yaser"><img src="https://img.shields.io/badge/Wellfound-Profile-ff8fd1?style=for-the-badge&logo=wellfound&logoColor=white&labelColor=1a1033"/></a>
+<a href="https://wuzzuf.net/me/nourhan-yaser-6be014a963"><img src="https://img.shields.io/badge/Wuzzuf-Profile-7fe7ff?style=for-the-badge&logo=briefcase&logoColor=white&labelColor=1a1033"/></a>
 
 <sub>designed with 💜 in pixels</sub>
 
